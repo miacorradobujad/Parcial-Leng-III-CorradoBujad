@@ -1,0 +1,23 @@
+body{
+    background-color: #f4f4f4;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+.caja-formulario{
+    background-color: white;
+    width: 500px;
+    padding: 25px;
+    border-radius: 10px;
+}
+.error{
+    color: red;
+    font-size: 14px;
+}
+
+.exito{
+    color: green;
+    font-weight: bold;
+}
